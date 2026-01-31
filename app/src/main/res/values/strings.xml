@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Intent Assignment</string>
+    <string name="intent_dashboard">Intent Dashboard</string>
+    <string name="btn_act">1. Activity to Activity (Extras &amp; Flags)</string>
+    <string name="btn_svc">2. Activity to Service</string>
+    <string name="btn_sys">3. Activity to System (Action/Data)</string>
+    <string name="btn_other">4. Activity to Other App (Chooser)</string>
+    <string name="btn_bcast">5. Activity to Broadcast</string>
+</resources>
